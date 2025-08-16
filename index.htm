@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game Advanced</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="controls">
+        <label for="difficulty">Zorluk:</label>
+        <select id="difficulty">
+    <option value="4">Kolay 4x4</option>
+    <option value="6">Orta 6x6</option>
+    <option value="8">Zor 8x8</option>
+  </select>
+        <button id="restart">Yeni Oyun</button>
+        <div id="timer">Süre: 0s</div>
+        <div id="moves">Hamle: 0</div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+    <div id="message"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
