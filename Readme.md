@@ -33,11 +33,10 @@ memory-game-advanced/
 ├─ index.html      # Ana HTML dosyası
 ├─ style.css       # Stil ve animasyonlar
 ├─ script.js       # Oyun mantığı
+
 💻 Teknolojiler
 HTML5
-
 CSS3 (3D Animasyonlar)
-
 Vanilla JavaScript
 
 
